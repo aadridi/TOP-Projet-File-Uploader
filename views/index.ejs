@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>File Uploader</title>
+	</head>
+	<body>
+		<h1>Project File Uploader</h1>
+		<% if (locals.currentUser) { %>
+			<% if (locals.currentUser.firstName) { %>
+				<h1>Welcome back <%= locals.currentUser.firstName %> !</h1>
+			<% } else { %>
+				<p>Welcome!</p>
+			<% } %>
+			<form action="/log-out" method="POST">
+    			<button type="submit">LOG OUT</button>
+			</form>
+		<% } else { %>
+			<p>You are not logged in.</p>
+			<a href="/sign-up">Create an account</a>
+			<a href="/log-in">Log In</a>
+		<% } %>
+	</body>
+</html>
