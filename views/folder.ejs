@@ -22,7 +22,7 @@
 			<% if (searchedFiles.length > 0) { %>
 				<ul>
 					<% searchedFiles.forEach((file) => { %>
-						<li><%= file.name %></li>
+						<li><a href="/folders/<%= searchedFolder.id %>/files/<%= file.id %>"><%= file.name %></a></li>
 					<% }) %>
 				</ul>
 			<% } else { %>
